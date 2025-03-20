@@ -1,10 +1,10 @@
-# JavaScript
+# [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 JavaScript is a programming language used to create interective web pages as well as data manipulation and validation.
 
 # Variables
 in JavaScript variables are containers for storing data values.
 
-# Data Types
+# [Data Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 JavaScript has 8 data types.
 
 1. Number
